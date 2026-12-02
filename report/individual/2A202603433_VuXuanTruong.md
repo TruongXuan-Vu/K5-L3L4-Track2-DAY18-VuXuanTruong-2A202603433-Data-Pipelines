@@ -6,7 +6,7 @@
 - MSSV: 2A202603433
 - Lớp: K5 · L3/L4 · Track2 · Day18
 - Repo bài nộp: `K5-L3L4-Track2-DAY18-VuXuanTruong-2A202603433-Data-Pipelines`
-- Commit được nộp: [cập nhật bằng `git rev-parse --short HEAD` sau khi commit bài; commit gốc hiện tại là `a48b062`]
+- Commit được nộp: `87c24de`
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.10; Windows 11 (10.0.26300); pytest 9.2.0 (lệnh chạy dùng `python lab/tools/test_lab.py`; file `lab/config/requirements.txt` ghi pytest 8.4.2 nhưng máy chạy thực tế 9.2.0)
 
 ## 2. Tóm tắt cách làm
